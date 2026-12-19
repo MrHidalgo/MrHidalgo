@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Andrii 👋
 
-<!--
-**MrHidalgo/MrHidalgo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer based in Kyiv. I build fast, accessible, pixel-accurate websites from design to deploy.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Core:** HTML5, CSS3 / SCSS, JavaScript (ES modules), Tailwind CSS
+- **Build & tooling:** Vite, Nunjucks, ESLint, Prettier, Vitest, GitHub Actions
+- **Frameworks:** Next.js, React (actively deepening)
+- **Focus:** responsive layouts, accessibility (WCAG AA), performance, clean maintainable code
+
+## Featured
+
+- [**VanillaJSNunjucks**](https://github.com/MrHidalgo/VanillaJSNunjucks) — my base template for client sites: Vite + Vanilla JS + Tailwind v4 + Nunjucks + SCSS, with responsive image pipeline, accessible components, tests and CI.
+
+## Work with me
+
+Available for freelance front-end projects: landing pages, multi-page marketing sites, design-to-code, and template/tooling setup.
+
+- Upwork: [upwork.com/fl/akovalenko](https://www.upwork.com/fl/akovalenko)
